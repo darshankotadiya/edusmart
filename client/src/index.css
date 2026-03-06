@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px; /* Standard compact size for professional apps */
+}
+
+body {
+  @apply bg-[#F9FAFB] text-[#111827] antialiased m-0 p-0;
+}
+
+/* Fix for big layouts */
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
